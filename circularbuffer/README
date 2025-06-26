@@ -1,0 +1,10 @@
+gcc -o circularbuffer circularbuffer.c
+
+代码说明
+1. 结构体定义：CircularBuffer 结构体包含一个固定大小的数组 buffer，以及两个指针 head 和 tail，分别指向缓存的头部和尾部。count 用于记录缓存中的元素数量。
+2. 初始化：initCircularBuffer 函数将头指针、尾指针和元素数量初始化为 0。
+3. 判断空和满：isCircularBufferEmpty 和 isCircularBufferFull 函数分别用于判断缓存是否为空或已满。
+4. 添加元素：enqueueCircularBuffer 函数将元素添加到缓存的尾部，并更新尾指针和元素数量。如果缓存已满，返回 0 表示失败。
+5. 取出元素：dequeueCircularBuffer 函数从缓存的头部取出元素，并更新头指针和元素数量。如果缓存为空，返回 0 表示失败。
+6. 测试代码：main 函数中包含了对循环缓存的测试代码，包括添加元素和取出元素的操作。
+
